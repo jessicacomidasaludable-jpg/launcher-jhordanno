@@ -1,0 +1,6 @@
+{
+  "name": "Jhordanno Launcher",
+  "description": "Interactive Android Jetpack Compose launcher simulator, encrypted app vault inspector, and live Kotlin/Gradle project generator for com.jhordanno.launcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
